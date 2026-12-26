@@ -1,0 +1,53 @@
+Annotator ID,Synthetic team member,Project,Role,Locale pod,QA items reviewed,Quality score (0–100),Score band,Follow-up,AHT (minutes),Assigned QA auditor
+IDEAS-001,Abiola Adebayo,IDEAS,AI Response Evaluator,English,40,96,90s,Maintain calibration; share strong examples,11.2,Amina Yusuf
+IDEAS-002,Tolu Akinola,IDEAS,AI Response Evaluator,French,53,94,90s,Maintain calibration; share strong examples,12.9,Amina Yusuf
+IDEAS-003,Sade Ogundipe,IDEAS,AI Response Evaluator,Spanish,66,92,90s,Maintain calibration; share strong examples,14.6,Amina Yusuf
+IDEAS-004,Chika Nwosu,IDEAS,AI Response Evaluator,Multilingual QA,79,98,90s,Maintain calibration; share strong examples,16.3,Amina Yusuf
+IDEAS-005,Ifeanyi Okafor,IDEAS,AI Response Evaluator,English,92,91,90s,Maintain calibration; share strong examples,18,Amina Yusuf
+IDEAS-006,Bisi Adeyemi,IDEAS,AI Response Evaluator,French,44,95,90s,Maintain calibration; share strong examples,19.7,Amina Yusuf
+IDEAS-007,Emeka Eze,IDEAS,AI Response Evaluator,Spanish,57,93,90s,Maintain calibration; share strong examples,21.4,Amina Yusuf
+IDEAS-008,Kemi Balogun,IDEAS,AI Response Evaluator,Multilingual QA,70,97,90s,Maintain calibration; share strong examples,23.1,Amina Yusuf
+IDEAS-009,Yusuf Bello,IDEAS,AI Response Evaluator,English,83,94,90s,Maintain calibration; share strong examples,24.8,Amina Yusuf
+IDEAS-010,Ngozi Eze,IDEAS,AI Response Evaluator,French,96,90,90s,Maintain calibration; share strong examples,10.5,Amina Yusuf
+IDEAS-011,Chinedu Okafor,IDEAS,AI Response Evaluator,Spanish,48,92,90s,Maintain calibration; share strong examples,12.2,Amina Yusuf
+IDEAS-012,Amina Yusuf,IDEAS,AI Response Evaluator,Multilingual QA,61,96,90s,Maintain calibration; share strong examples,13.9,Amina Yusuf
+IDEAS-013,Bola Akinyemi,IDEAS,AI Response Evaluator,English,74,95,90s,Maintain calibration; share strong examples,15.6,Amina Yusuf
+IDEAS-014,Ifeoma Nwosu,IDEAS,AI Response Evaluator,French,87,93,90s,Maintain calibration; share strong examples,17.3,Chinedu Okafor
+IDEAS-015,Tunde Adeyemi,IDEAS,AI Response Evaluator,Spanish,100,98,90s,Maintain calibration; share strong examples,19,Chinedu Okafor
+IDEAS-016,Maryam Sani,IDEAS,AI Response Evaluator,Multilingual QA,52,94,90s,Maintain calibration; share strong examples,20.7,Chinedu Okafor
+IDEAS-017,Kelechi Obi,IDEAS,AI Response Evaluator,English,65,91,90s,Maintain calibration; share strong examples,22.4,Chinedu Okafor
+IDEAS-018,Damilola Ajayi,IDEAS,AI Response Evaluator,French,78,96,90s,Maintain calibration; share strong examples,24.1,Chinedu Okafor
+IDEAS-019,Zainab Ibrahim,IDEAS,AI Response Evaluator,Spanish,91,92,90s,Maintain calibration; share strong examples,9.8,Chinedu Okafor
+IDEAS-020,Oluwaseun Bakare,IDEAS,AI Response Evaluator,Multilingual QA,43,95,90s,Maintain calibration; share strong examples,11.5,Chinedu Okafor
+IDEAS-021,Adaeze Ibe,IDEAS,AI Response Evaluator,English,56,93,90s,Maintain calibration; share strong examples,13.2,Chinedu Okafor
+IDEAS-022,Femi Oladipo,IDEAS,AI Response Evaluator,French,69,97,90s,Maintain calibration; share strong examples,14.9,Chinedu Okafor
+IDEAS-023,Hauwa Musa,IDEAS,AI Response Evaluator,Spanish,82,90,90s,Maintain calibration; share strong examples,16.6,Chinedu Okafor
+IDEAS-024,Kunle Adesina,IDEAS,AI Response Evaluator,Multilingual QA,95,94,90s,Maintain calibration; share strong examples,18.3,Chinedu Okafor
+IDEAS-025,Amaka Nwachukwu,IDEAS,AI Response Evaluator,English,47,98,90s,Maintain calibration; share strong examples,20,Chinedu Okafor
+IDEAS-026,Seyi Ojo,IDEAS,AI Response Evaluator,French,60,92,90s,Maintain calibration; share strong examples,21.7,Chinedu Okafor
+IDEAS-027,Fatima Abdullahi,IDEAS,AI Response Evaluator,Spanish,73,95,90s,Maintain calibration; share strong examples,23.4,Ifeoma Nwosu
+IDEAS-028,Tobi Eze,IDEAS,AI Response Evaluator,Multilingual QA,86,91,90s,Maintain calibration; share strong examples,25.1,Ifeoma Nwosu
+IDEAS-029,Nneka Umeh,IDEAS,AI Response Evaluator,English,99,96,90s,Maintain calibration; share strong examples,10.8,Ifeoma Nwosu
+IDEAS-030,Musa Garba,IDEAS,AI Response Evaluator,French,51,93,90s,Maintain calibration; share strong examples,12.5,Ifeoma Nwosu
+IDEAS-031,Temitope Lawal,IDEAS,AI Response Evaluator,Spanish,64,94,90s,Maintain calibration; share strong examples,14.2,Ifeoma Nwosu
+IDEAS-032,Nnamdi Udo,IDEAS,AI Response Evaluator,Multilingual QA,77,97,90s,Maintain calibration; share strong examples,15.9,Ifeoma Nwosu
+IDEAS-033,Aisha Sule,IDEAS,AI Response Evaluator,English,90,90,90s,Maintain calibration; share strong examples,17.6,Ifeoma Nwosu
+IDEAS-034,Chisom Eze,IDEAS,AI Response Evaluator,French,42,95,90s,Maintain calibration; share strong examples,19.3,Ifeoma Nwosu
+IDEAS-035,Babatunde Alao,IDEAS,AI Response Evaluator,Spanish,55,92,90s,Maintain calibration; share strong examples,21,Ifeoma Nwosu
+IDEAS-036,Yetunde Fashola,IDEAS,AI Response Evaluator,Multilingual QA,68,98,90s,Maintain calibration; share strong examples,22.7,Ifeoma Nwosu
+IDEAS-037,Obinna Iroha,IDEAS,AI Response Evaluator,English,81,94,90s,Maintain calibration; share strong examples,24.4,Ifeoma Nwosu
+IDEAS-038,Hadiza Bello,IDEAS,AI Response Evaluator,French,94,96,90s,Maintain calibration; share strong examples,10.1,Ifeoma Nwosu
+IDEAS-039,Uchechi Mba,IDEAS,AI Response Evaluator,Spanish,46,91,90s,Maintain calibration; share strong examples,11.8,Ifeoma Nwosu
+IDEAS-040,Segun Afolabi,IDEAS,AI Response Evaluator,Multilingual QA,59,93,90s,Maintain calibration; share strong examples,13.5,Kelechi Obi
+IDEAS-041,Rukayat Balogun,IDEAS,AI Response Evaluator,English,72,95,90s,Maintain calibration; share strong examples,15.2,Kelechi Obi
+IDEAS-042,Efe Oghene,IDEAS,AI Response Evaluator,French,85,90,90s,Maintain calibration; share strong examples,16.9,Kelechi Obi
+IDEAS-043,Chiamaka Nnaji,IDEAS,AI Response Evaluator,Spanish,98,88,80s,Targeted calibration and rubric coaching,18.6,Kelechi Obi
+IDEAS-044,Ibrahim Sulaiman,IDEAS,AI Response Evaluator,Multilingual QA,50,86,80s,Targeted calibration and rubric coaching,20.3,Kelechi Obi
+IDEAS-045,Funmi Ajibade,IDEAS,AI Response Evaluator,English,63,84,80s,Targeted calibration and rubric coaching,22,Kelechi Obi
+IDEAS-046,Oghenekaro Ede,IDEAS,AI Response Evaluator,French,76,82,80s,Targeted calibration and rubric coaching,23.7,Kelechi Obi
+IDEAS-047,Lola Akinyemi,IDEAS,AI Response Evaluator,Spanish,89,81,80s,Targeted calibration and rubric coaching,25.4,Kelechi Obi
+IDEAS-048,Bashir Adamu,IDEAS,AI Response Evaluator,Multilingual QA,41,79,70s,Targeted calibration and rubric coaching,11.1,Kelechi Obi
+IDEAS-049,Nkiru Maduka,IDEAS,AI Response Evaluator,English,54,78,70s,Targeted calibration and rubric coaching,12.8,Kelechi Obi
+IDEAS-050,Oluwatobi Fashina,IDEAS,AI Response Evaluator,French,67,75,70s,Targeted calibration and rubric coaching,14.5,Kelechi Obi
+IDEAS-051,Hassan Danjuma,IDEAS,AI Response Evaluator,Spanish,80,72,70s,Targeted calibration and rubric coaching,16.2,Kelechi Obi
+IDEAS-052,Ezinne Okoro,IDEAS,AI Response Evaluator,Multilingual QA,93,85,80s,Targeted calibration and rubric coaching,17.9,Kelechi Obi

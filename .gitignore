@@ -1,0 +1,4 @@
+# Local runtime and generated inspection artifacts
+work/node_modules
+outputs/*.inspect.ndjson
+.DS_Store
